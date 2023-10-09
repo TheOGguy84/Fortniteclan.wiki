@@ -1,2 +1,2 @@
 Welcome to the Fortniteclan wiki!
-Get clipped
+Get the dub
